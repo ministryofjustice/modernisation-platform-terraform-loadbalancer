@@ -125,7 +125,7 @@ data "aws_iam_policy_document" "bucket_policy" {
 
 data "aws_elb_service_account" "default" {}
 
-#tfsec:ignore:aws-elb-alb-not-public
+
 resource "aws_lb" "loadbalancer" {
   #checkov:skip=CKV_AWS_150:preventing destroy can be controlled outside of the module
   #checkov:skip=CKV2_AWS_28:WAF is configured outside of the module for more flexibility
